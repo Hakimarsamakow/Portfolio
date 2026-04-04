@@ -1,5 +1,246 @@
 .header {
   width: 1920px;
   height: 800px;
-  
+}
+
+:root {
+  --light-color: #f5f5f7;
+  --dark-color: #221f20;
+  --container-padding: 13%;
+  --footer-padding: 10%;
+}
+.html {
+  font-family: "Inter", sans-serif;
+}
+
+.promo {
+  background-image: url("/src/img/main_bg.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 800px;
+}
+
+.promo-wrapper {
+  padding-left: var(--container-padding);
+}
+
+.promo_title {
+  color: var(--light-color);
+  text-transform: uppercase;
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 400;
+  margin-top: 75px;
+  position: absolute;
+}
+
+.promo_subtitle {
+  font-size: 32px;
+  font-weight: 100;
+  color: var(--light-color);
+  position: absolute;
+  margin-top: 272px;
+  font-family: Inter;
+}
+
+.portfolio-button {
+  width: 160px;
+  height: 38px;
+  border: 1px solid var(--light-color);
+  border-radius: 0;
+  margin-top: 331px;
+  position: absolute;
+}
+
+.portfolio-button-text {
+  font-family: Inter;
+  color: var(--light-color);
+  font-size: 16px;
+  font-weight: 100;
+  margin-left: 49px;
+  position: absolute;
+  margin-top: 9px;
+  text-decoration: none;
+}
+
+.arrow-png {
+  position: absolute;
+  top: 480px;
+  left: 280px;
+}
+
+.location-title {
+  font-size: 16px;
+  font-weight: 100;
+  color: var(--light-color);
+  font-family: Inter;
+  margin-top: 469px;
+  position: absolute;
+}
+
+.promo__address {
+  font-size: 16px;
+  font-weight: 100;
+  color: var(--light-color);
+  font-family: Inter;
+  margin-top: 469px;
+  position: absolute;
+  margin-top: 100px;
+  white-space: nowrap;
+  font-style: normal;
+}
+
+.second-section {
+  height: 20px;
+  width: 100%;
+  display: flex;
+  background-color: black;
+  padding-left: 360px;
+  padding-right: 360px;
+}
+
+.promo_phone_number {
+  color: inherit;
+  text-decoration: none;
+}
+
+.landscape {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+}
+
+.keywords {
+  display: flex;
+  margin-top: 449px;
+  margin-left: 160px;
+  list-style-type: none;
+}
+
+.business {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.vogue {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.casual {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.style {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.pets {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.industrial {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.family {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.company {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.clothes {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+.design {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.urban {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.fashion {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.portrait {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
+}
+
+.nature {
+  font-family: Inter;
+  font-weight: 100;
+  font-size: 10px;
+  color: var(--light-color);
+  margin-top: 4px;
+  margin-left: 38px;
 }
