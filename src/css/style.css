@@ -113,8 +113,11 @@
   margin-top: 4px;
 }
 
-.tag-wrapper {
+.keywords {
   display: flex;
+  margin-top: 449px;
+  margin-left: 160px;
+  list-style-type: none;
 }
 
 .business {
