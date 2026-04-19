@@ -21,8 +21,9 @@
   height: 800px;
 }
 
-.promo-wrapper {
+.container {
   padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
 }
 
 .promo_title {
@@ -244,3 +245,73 @@
   margin-top: 4px;
   margin-left: 38px;
 }
+
+.about-section {
+  height: 715px;
+  margin-top: 1px;
+}
+
+.about-text {
+  font-family: Inter;
+  font-weight: normal;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  margin-top: 243px;
+  position: absolute;
+}
+
+.what-you-can-expect {
+  font-family: Inter;
+  font-weight: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-top: 208px;
+  position: absolute;
+}
+
+.all-services {
+  font-family: Inter;
+  font-weight: normal;
+  font-weight: 400;
+  font-size: 16px;
+  position: absolute;
+  font-style: italic;
+  margin-top: 515px;
+}
+
+.portrait-photography-list {
+    list-style: none;
+    font-family: Inter;
+    font-weight; 
+    font-weight: 400;             
+    font-size: 16px;                 
+    line-height: 19px;   
+    letter-spacing: -0.01em;
+    margin-top: 554px;
+    position: absolute;
+    margin-left: -40px;
+}
+
+.margin-t {
+  margin-top: 10px;
+}
+
+.with-a-background-text {
+    list-style: none;
+    font-family: Inter;
+    font-weight: 400;             
+    font-size: 18px;                 
+    line-height: 24px;   
+    letter-spacing: 2%;
+    margin-top: 520px;
+    margin-left: 700px;
+}
+
+.two-block-wrapper {
+  display: flex;
+}
+
